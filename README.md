@@ -1,4 +1,4 @@
-# Velokurier Website: 3 Designrichtungen (Stand 11.12.2026)
+# Velokurier Website: 3 Designrichtungen (Stand 21.12.2026)
 
 Kopie des Design-Canvas https://claude.ai/artifact/PZ14ER5gkcqgfA3EU6XcYz, Version 1797026491-6c23.
 
@@ -31,3 +31,16 @@ Sie sind Ansichtskopien, nicht der Code für die echte Website.
 Einziger Unterschied zum Canvas: In C werden auf schmalen Bildschirmen das Desktop-Menü und
 "Kurier buchen" ausgeblendet, wie es das Design vorsieht. Im Canvas-Quelltext von C überstimmt
 eine Inline-Angabe (display) diese Ausblend-Regeln; das wird dort noch korrigiert.
+
+## Neu am 21.12.2026: Logo als Vektor
+
+Aus `data/archive-2024/site/images/velologo.jpg` nachgezeichnet, Hintergrund transparent (in `assets/`):
+
+- `velologo.svg`: Originalfarben (grünes Kettenblatt, weiße Schrift mit schwarzem Rand)
+- `velologo-sw.svg`: schwarz-weiß, Kettenblatt und Kurbeln schwarz
+- `velologo-text.svg`: nur die Schrift, ganz schwarz
+
+In Design A steht das Logo statt der Überschrift "Der Fahrradkurier für Kassel." im grünen Kopfbereich
+(hell und dunkel gleich): am Desktop (`A_Flyer-Pop.html`) `velologo-sw.svg`, am Handy
+(`A_Flyer-Pop_Handy_dunkel.html` und `_hell.html`) `velologo-text.svg`. Das Logo im Header ist unverändert.
+Die Canvas-Dateien in `project/` sind unverändert.
